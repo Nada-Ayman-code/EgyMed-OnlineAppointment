@@ -352,7 +352,7 @@ export default {
   },
   methods: {
     async getDoctors() {
-      await fetch(`https://mocki.io/v1/48c7e937-28da-4b4f-949c-702a34f2e3a4`)
+      await fetch(`https://mocki.io/v1/d36df4c3-2b8a-47b7-9625-e85a886e7b83`)
         .then((res) => res.json())
         .then((data) => {
           this.doctors = data;
